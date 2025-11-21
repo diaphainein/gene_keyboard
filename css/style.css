@@ -1,0 +1,196 @@
+/* CSS is NOT responsive - desktop only! */
+
+/* General Styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+main {
+  margin-top: 1rem;
+  margin-bottom: 6rem;
+  flex: 1 0 auto;
+}
+
+/* Colors */
+:root {
+  --green: #81BA43;
+  --dark-blue: #286B84;
+  --keyboard-blue: #0289BD;
+  --light-blue: #49DEFF;
+  --lighter-blue: #52CFFF;
+  --key-shadow: #E8E8E8;
+  --dark-gray: #656567;
+  --black: #121212;
+  --white: #FFFFFF;
+}
+
+/* Fonts */
+.winky {
+  font-family: "Winky Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+.dynapuff {
+  font-family: "DynaPuff", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.semi-bold {
+  font-weight: 600;
+}
+
+/* bg-color */
+body {
+  background-color: var(--green);
+  display: flex;
+  flex-direction: column;
+}
+
+/* image */
+.img-container {
+  max-width: 13%;
+  margin: 0 auto;
+}
+
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Section Alignment */
+#barks,
+#lasers,
+#toot {
+  display: inline-block;
+  margin: 0 0.5rem;
+}
+
+/* Text */
+h1,
+p {
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  padding-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.125rem;
+}
+
+p {
+  font-size: 1.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* Keyboard */
+.keyboard-container {
+  background-color: var(--keyboard-blue);
+  border: 5px solid var(--dark-blue);
+  max-width: 490px;
+  margin: 3rem auto 0;
+}
+
+.keyboard-top {
+  height: 40px;
+  border-bottom: 5px solid var(--dark-blue);
+  width: 68.7%;
+  margin: 0 0 0 auto;
+  position: relative;
+  bottom: 10px;
+}
+
+.keyboard-speaker {
+  width: 150px;
+  height: 135px;
+  display: inline-block;
+  border-right: 5px solid var(--dark-blue);
+  margin-top: -15px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.keyboard-speaker ul:first-of-type,
+.keyboard-speaker ul:last-of-type {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.keyboard-speaker ul:first-of-type>li {
+  background-color: var(--light-blue);
+  height: 15px;
+  width: 20px;
+  margin: 0 0.25rem 0.5rem;
+}
+
+.keyboard-speaker ul:last-of-type {
+  background-color: var(--black);
+  height: 100px;
+  width: 100px;
+  margin: 0.5rem auto 0;
+  flex-direction: column;
+}
+
+.keyboard-speaker ul:last-of-type>li {
+  height: 10px;
+  width: 75px;
+  background-color: var(--dark-gray);
+  margin: 0.25rem 0;
+}
+
+/* Button Keyboard Styling */
+.keyboard-inner {
+  display: inline-block;
+  width: 65%;
+  text-align: center;
+  margin-top: -45px;
+}
+
+button {
+  padding: 2.25rem 0.5rem 4rem;
+  font-family: "Winky Sans", sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem;
+}
+
+/* Footer */
+footer {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+footer ul {
+  margin: 2rem 0 2rem 2rem;
+}
+
+footer ul li {
+  margin: 0.5rem 0 0.5rem 1rem;
+  font-size: 1rem;
+}
+
+footer ul li a {
+  color: var(--white);
+  text-decoration: none;
+}
+
+footer ul li a:hover,
+footer ul li a:focus {
+  text-decoration: underline;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  <title>a11y interfaces</title>
+</head>
+<!-- This is NOT responsive - desktop only! -->
+
+<body>
+  <main>
+    <section id="intro" aria-label="Introduction">
+      <div class="img-container">
+        <img src="images/gene-keyboard.jpg" alt="Gene Belcher holding his keyboard" class="img-fluid">
+      </div>
+      <h1 class="dynapuff">Gene Belcher's Keyboard</h1>
+      <p class="winky semi-bold">Play Gene classics like dog barks, lasers, and the iconic toot sound!</p>
+    </section>
+    <section class="keyboard-container" tabindex="-1">
+      <div class="keyboard-top" tabindex="-1"></div>
+      <div class="keyboard-speaker" tabindex="-1">
+        <ul tabindex="-1">
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+        <ul tabindex="-1">
+          <li></li>
+          <li></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+      <div class="keyboard-inner" tabindex="0">
+        <div id="barks" role="region" aria-label="Piano Key Dog Bark Sound Inputs" tabindex="0">
+          <h2 class="winky">Barks</h2>
+        </div>
+        <div id="lasers" role="region" aria-label="Piano Key Laser Sound Inputs" tabindex="0">
+          <h2 class="winky">Lasers</h2>
+        </div>
+        <div id="toot" role="region" aria-label="Piano Key Toot Input" tabindex="0">
+          <h2 class="winky">Toot</h2>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <ul class="winky">
+      <li>Lauren Cotto</li>
+      <li>Application Development</li>
+      <li>
+        <a href="https://github.com/APD-Classroom/a11y-interfaces-diaphainein" target="_blank">
+          <span style="display:none;">opens in new tab</span>
+          3.9 Assignment: Accessible Interfaces
+        </a>
+      </li>
+      <li>March 25, 2025</li>
+    </ul>
+  </footer>
+  <!-- Javascript -->
+  <script src="js/navigation.js" type="module"></script>
+  <script src="js/script.js" type="module"></script>
+</body>
+
+</html>
